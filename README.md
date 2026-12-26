@@ -56,13 +56,7 @@ flowchart LR
 
 ## 📜 자격
 
-<p>
-<img alt="빅데이터분석기사 2026.12" src="https://img.shields.io/badge/%EB%B9%85%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B6%84%EC%84%9D%EA%B8%B0%EC%82%AC-2026.12-534AB7?style=for-the-badge">
-<img alt="ADsP 2026.11" src="https://img.shields.io/badge/ADsP-2026.11-534AB7?style=for-the-badge">
-<br>
-<img alt="OPIc IH" src="https://img.shields.io/badge/OPIc-IH-E8590C?style=for-the-badge">
-<img alt="삼성 SW 역량평가 A+" src="https://img.shields.io/badge/%EC%82%BC%EC%84%B1%20SW%20%EC%97%AD%EB%9F%89%ED%8F%89%EA%B0%80-A%2B-1428A0?style=for-the-badge">
-</p>
+빅데이터분석기사, ADsP, OPIc IH, 삼성 SW 역량평가 A+
 
 ## 알고리즘
 
