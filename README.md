@@ -43,6 +43,8 @@ SSAFY에서 AI 도구를 활용해 만들었고, 코드를 하나씩 이해하�
 <img alt="Django" src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&amp;logo=django&amp;logoColor=white">
 <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&amp;logo=fastapi&amp;logoColor=white">
 <img alt="Kafka" src="https://img.shields.io/badge/Kafka-231F20?style=for-the-badge&amp;logo=apachekafka&amp;logoColor=white">
+<img alt="Flink" src="https://img.shields.io/badge/Flink-E6526F?style=for-the-badge&amp;logo=apacheflink&amp;logoColor=white">
+<img alt="Spark" src="https://img.shields.io/badge/Spark-E25A1C?style=for-the-badge&amp;logo=apachespark&amp;logoColor=white">
 <img alt="Airflow" src="https://img.shields.io/badge/Airflow-017CEE?style=for-the-badge&amp;logo=apacheairflow&amp;logoColor=white">
 </p>
 
