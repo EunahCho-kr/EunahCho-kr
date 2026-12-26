@@ -9,7 +9,7 @@ flowchart LR
     class A,B,C step
 ```
 
-## 해온 일
+## 이력
 
 | 단계 | 내용 |
 | --- | --- |
@@ -64,7 +64,7 @@ flowchart LR
 <img alt="삼성 SW 역량평가 A+" src="https://img.shields.io/badge/%EC%82%BC%EC%84%B1%20SW%20%EC%97%AD%EB%9F%89%ED%8F%89%EA%B0%80-A%2B-1428A0?style=for-the-badge">
 </p>
 
-## 꾸준히 하는 것
+## 알고리즘
 
 [알고리즘 풀이](https://github.com/EunahCho-kr/algorithms): 백준, SWEA, 프로그래머스 문제를 유형별로 정리하고 있어요.
 
