@@ -26,7 +26,7 @@ SSAFY에서 AI 도구를 활용해 만들었고, 코드를 하나씩 이해하�
 | --- | --- | --- |
 | [**FlowLab**](https://github.com/EunahCho-kr/FlowLab) | 팀에서 답을 놓친 요청을 찾아 알려주는 서비스 | 기획, 백엔드 |
 | **모여라 대전의 숲** | 대전 5개 구 동네 커뮤니티 | DB |
-| **GoRail Europe** | 실제 시간표로 유럽 열차 이동 계획하기 | 개인 프로젝트 |
+| [**GoRail Europe**](https://github.com/EunahCho-kr/GoRail-Europe) | 실제 시간표로 유럽 열차 이동 계획하기 | 개인 프로젝트 |
 
 ## 💪 쓰는 기술
 
